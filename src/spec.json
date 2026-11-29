@@ -1,0 +1,259 @@
+{
+  "title": "Gestione delle pratiche allo sportello",
+  "description": "Consultazione delle richieste dei cittadini, con stato di lavorazione e scadenza.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "sportello-cittadino",
+      "title": "Sportello cittadino",
+      "description": "Invia una richiesta e consulta lo stato delle pratiche in corso.",
+      "metrics": [
+        {
+          "label": "Pratiche totali",
+          "value": "8"
+        },
+        {
+          "label": "In istruttoria",
+          "value": "3"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Richiedente",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Residenza",
+          "Nubi Lume",
+          "In istruttoria",
+          "18/06/2025"
+        ],
+        [
+          "SP-2042",
+          "Occupazione suolo",
+          "Vela Rugiada",
+          "Ricevuta",
+          "19/06/2025"
+        ],
+        [
+          "SP-2043",
+          "Accesso atti",
+          "Lumo Brina",
+          "Da integrare",
+          "20/06/2025"
+        ],
+        [
+          "SP-2044",
+          "Iscrizione servizio",
+          "Nubi Farnia",
+          "In istruttoria",
+          "21/06/2025"
+        ],
+        [
+          "SP-2045",
+          "Concessione temporanea",
+          "Vela Mirto",
+          "Completata",
+          "23/06/2025"
+        ],
+        [
+          "SP-2046",
+          "Residenza",
+          "Lumo Salvia",
+          "Ricevuta",
+          "24/06/2025"
+        ],
+        [
+          "SP-2047",
+          "Accesso atti",
+          "Nubi Cobalto",
+          "Da integrare",
+          "25/06/2025"
+        ],
+        [
+          "SP-2048",
+          "Iscrizione servizio",
+          "Vela Ambra",
+          "In istruttoria",
+          "26/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Richiedente",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "richieste-in-lavorazione",
+      "title": "Richieste in lavorazione",
+      "description": "Elenco delle pratiche che richiedono attività o integrazioni.",
+      "metrics": [
+        {
+          "label": "In istruttoria",
+          "value": "3"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Referente ufficio",
+        "Stato",
+        "Ultimo aggiornamento"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Residenza",
+          "Sportello Lumo",
+          "In istruttoria",
+          "14/06/2025"
+        ],
+        [
+          "SP-2043",
+          "Accesso atti",
+          "Ufficio Vela",
+          "Da integrare",
+          "15/06/2025"
+        ],
+        [
+          "SP-2044",
+          "Iscrizione servizio",
+          "Sportello Nubi",
+          "In istruttoria",
+          "15/06/2025"
+        ],
+        [
+          "SP-2047",
+          "Accesso atti",
+          "Ufficio Lumo",
+          "Da integrare",
+          "16/06/2025"
+        ],
+        [
+          "SP-2048",
+          "Iscrizione servizio",
+          "Sportello Vela",
+          "In istruttoria",
+          "16/06/2025"
+        ],
+        [
+          "SP-2049",
+          "Occupazione suolo",
+          "Ufficio Nubi",
+          "Ricevuta",
+          "16/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Referente ufficio",
+        "Stato",
+        "Ultimo aggiornamento"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze delle pratiche",
+      "description": "Pratiche ordinate per prossima data utile, per agevolare il monitoraggio.",
+      "metrics": [
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "6"
+        },
+        {
+          "label": "Completate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Stato",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Residenza",
+          "18/06/2025",
+          "In istruttoria",
+          "Media"
+        ],
+        [
+          "SP-2042",
+          "Occupazione suolo",
+          "19/06/2025",
+          "Ricevuta",
+          "Bassa"
+        ],
+        [
+          "SP-2043",
+          "Accesso atti",
+          "20/06/2025",
+          "Da integrare",
+          "Alta"
+        ],
+        [
+          "SP-2044",
+          "Iscrizione servizio",
+          "21/06/2025",
+          "In istruttoria",
+          "Media"
+        ],
+        [
+          "SP-2045",
+          "Concessione temporanea",
+          "23/06/2025",
+          "Completata",
+          "Bassa"
+        ],
+        [
+          "SP-2046",
+          "Residenza",
+          "24/06/2025",
+          "Ricevuta",
+          "Media"
+        ],
+        [
+          "SP-2047",
+          "Accesso atti",
+          "25/06/2025",
+          "Da integrare",
+          "Alta"
+        ],
+        [
+          "SP-2048",
+          "Iscrizione servizio",
+          "26/06/2025",
+          "In istruttoria",
+          "Media"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Stato",
+        "Priorità"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
